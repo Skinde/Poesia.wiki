@@ -1,4 +1,4 @@
-Handles Events
+Handles Events. Note that for keypress and keyrelease the Event Handler uses the Keyboard Handler
 
 # References
 
