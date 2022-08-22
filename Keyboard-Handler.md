@@ -30,6 +30,8 @@ mapped_key_released = {
     pygame.K_w: stop_moving_player_up
 }
 
+# Functions
+
 ## __init__(self, ref_to_conf, ref_to_game)
 
 Simply copies the references from to the config and game from the parameters to it's respective values
