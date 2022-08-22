@@ -4,7 +4,7 @@ Handles Events. Note that for keypress and keyrelease the Event Handler uses the
 
 ## reference_to_conf
 
-Reference to the config object
+Reference to the [config](https://github.com/Skinde/Poesia/wiki/Config) object
 
 ## reference_to_game
 
