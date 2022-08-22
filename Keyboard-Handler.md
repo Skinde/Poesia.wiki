@@ -2,11 +2,11 @@ Handles keyboard events (aka Keypress and Keyrelease)
 
 # References 
 
-##reference_to_conf
+## reference_to_conf
 
 Reference to the config object
 
-##reference_to_game
+## reference_to_game
 
 Reference to the game object
 
@@ -18,7 +18,7 @@ Map of pygame.key to a function that should run when the key is pressed down
 example:
 
 mapped_key_press = {
-    pygame.K_w: move_player_up()
+    pygame.K_w: move_player_up
 }
 
 ## mapped_key_release
