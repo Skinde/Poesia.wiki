@@ -3,7 +3,7 @@ Saves the default configuration for the engine.
 # Default settings
 
 ## width
-screen with by default 800
+screen width by default 800
 
 ## window
 reference to the [pygame display object](https://www.pygame.org/docs/ref/display.html) 
